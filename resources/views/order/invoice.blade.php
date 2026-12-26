@@ -198,6 +198,14 @@
                             ✓ Simulasikan Pembayaran Berhasil (Demo Lokal)
                         </button>
                     </form>
+                    <a
+                        href="https://wa.me/{{ preg_replace('/\D/', '', $siteSettings['cs_phone'] ?? '6285351221602') }}?text={{ urlencode('Halo Admin, saya ingin konfirmasi pembayaran faktur ' . $order->invoice_number . ' (' . $order->game->name . ' - ' . ($order->product->name ?? '') . ') sebesar Rp. ' . number_format($order->total_amount, 0, ',', '.')) }}"
+                        target="_blank"
+                        rel="noopener"
+                        class="block w-full py-2.5 rounded-xl border border-[#2979FF]/60 hover:bg-[#2979FF]/15 text-[#2979FF] text-xs font-bold transition"
+                    >
+                        💬 Konfirmasi / Chat WA Admin
+                    </a>
                 @endif
             </div>
         </div>

@@ -867,6 +867,14 @@
                     class="py-2.5 rounded-xl bg-[#2979FF] hover:bg-blue-500 text-white text-xs font-bold shadow-lg shadow-[#2979FF]/30 cursor-pointer"
                 >Bayar Sekarang</button>
             </div>
+            <a
+                :href="'https://wa.me/{{ preg_replace('/\D/', '', $siteSettings['cs_phone'] ?? '6285351221602') }}?text=' + encodeURIComponent('Halo Admin, saya mau pesan {{ $game->name }}:\nItem: ' + (selectedProduct()?.name || '-') + '\nID Tujuan: ' + (zoneId ? (userId + ' (' + zoneId + ')') : userId) + '\nPembayaran: ' + (selectedPayment()?.name || '-') + '\nTotal: ' + formatRp(grandTotal()))"
+                target="_blank"
+                rel="noopener"
+                class="w-full py-2.5 rounded-xl border border-emerald-500/50 bg-emerald-500/10 hover:bg-emerald-600 text-emerald-300 hover:text-white text-xs font-bold flex items-center justify-center gap-2 transition"
+            >
+                <span>💬 Pesan Langsung via WA Admin</span>
+            </a>
         </form>
     </div>
 

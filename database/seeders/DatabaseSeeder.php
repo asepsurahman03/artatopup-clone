@@ -407,7 +407,7 @@ class DatabaseSeeder extends Seeder
             // === CATEGORY: Mobile Legends Regional (7 services) ===
             [
                 'cat' => 'Mobile Legends', 'name' => 'Mobile Legends Global', 'sub_name' => 'Diamonds', 'slug' => 'mobile-legends-global',
-                'thumbnail' => $cdnArta . '1741463279opup_-_Mobile_Legends_Global.webp',
+                'thumbnail' => '/images/games/ml-global.jpg',
                 'input_config' => $inputUserAndZone,
                 'info_form' => 'Khusus akun MLBB Region Global. Masukkan User ID & Zone ID.',
                 'service_badges' => [
@@ -419,7 +419,7 @@ class DatabaseSeeder extends Seeder
             ],
             [
                 'cat' => 'Mobile Legends', 'name' => 'Mobile Legends Malaysia', 'sub_name' => 'Diamonds', 'slug' => 'mobile-legends-malaysia',
-                'thumbnail' => $cdnArta . '1741464311opup_-_Mobile_Legends_Malaysia.webp',
+                'thumbnail' => '/images/games/ml-my.jpg',
                 'input_config' => $inputUserAndZone,
                 'info_form' => 'Khusus akun MLBB Region Malaysia. Masukkan User ID & Zone ID.',
                 'service_badges' => [
@@ -431,7 +431,7 @@ class DatabaseSeeder extends Seeder
             ],
             [
                 'cat' => 'Mobile Legends', 'name' => 'Mobile Legends Philippines', 'sub_name' => 'Diamonds', 'slug' => 'mobile-legends-philippines',
-                'thumbnail' => $cdnArta . '1741468708opup_-_Mobile_Legends_Philippines.webp',
+                'thumbnail' => '/images/games/ml-ph.jpg',
                 'input_config' => $inputUserAndZone,
                 'info_form' => 'Khusus akun MLBB Region Philippines. Masukkan User ID & Zone ID.',
                 'service_badges' => [
@@ -443,7 +443,7 @@ class DatabaseSeeder extends Seeder
             ],
             [
                 'cat' => 'Mobile Legends', 'name' => 'Mobile Legends Singapore', 'sub_name' => 'Diamonds', 'slug' => 'mobile-legends-singapore',
-                'thumbnail' => $cdnArta . '1752656166opup_-_Mobile_Legends_Singapore.webp',
+                'thumbnail' => '/images/games/ml-sg.jpg',
                 'input_config' => $inputUserAndZone,
                 'info_form' => 'Khusus akun MLBB Region Singapore. Masukkan User ID & Zone ID.',
                 'service_badges' => [
@@ -455,7 +455,7 @@ class DatabaseSeeder extends Seeder
             ],
             [
                 'cat' => 'Mobile Legends', 'name' => 'Mobile Legends Brazil', 'sub_name' => 'Diamonds', 'slug' => 'mobile-legends-brazil',
-                'thumbnail' => $cdnArta . '1752647004opup_-_Mobile_Legends_Brazil.webp',
+                'thumbnail' => '/images/games/ml-br.jpg',
                 'input_config' => $inputUserAndZone,
                 'info_form' => 'Khusus akun MLBB Region Brazil. Masukkan User ID & Zone ID.',
                 'service_badges' => [
@@ -478,7 +478,7 @@ class DatabaseSeeder extends Seeder
             ],
             [
                 'cat' => 'Mobile Legends', 'name' => 'Mobile Legends Turkey', 'sub_name' => 'Diamonds', 'slug' => 'mobile-legends-turkey',
-                'thumbnail' => $cdnArta . '1752668855opup_-_Mobile_Legends_Turkey.webp',
+                'thumbnail' => '/images/games/ml-tr.jpg',
                 'input_config' => $inputUserAndZone,
                 'info_form' => 'Khusus akun MLBB Region Turkey. Masukkan User ID & Zone ID.',
                 'service_badges' => [
@@ -490,13 +490,13 @@ class DatabaseSeeder extends Seeder
             ],
 
             // === CATEGORY: Free Fire Regional (7 services) ===
-            ['cat' => 'Free Fire', 'name' => 'Free Fire Global', 'sub_name' => 'Diamonds', 'slug' => 'free-fire-global', 'thumbnail' => $cdnGi . '1796026292964_bf5814d8.webp', 'input_config' => $inputSingleId, 'info_form' => 'Masukkan Player ID Free Fire Global.', 'service_badges' => [], 'sort_order' => 1],
-            ['cat' => 'Free Fire', 'name' => 'Free Fire MY/SG', 'sub_name' => 'Diamonds', 'slug' => 'free-fire-my-sg', 'thumbnail' => $cdnGi . '1796026292964_bf5814d8.webp', 'input_config' => $inputSingleId, 'info_form' => 'Masukkan Player ID Free Fire Malaysia/Singapore.', 'service_badges' => [], 'sort_order' => 2],
-            ['cat' => 'Free Fire', 'name' => 'Free Fire Philippines', 'sub_name' => 'Diamonds', 'slug' => 'free-fire-philippines', 'thumbnail' => $cdnGi . '1796026292964_bf5814d8.webp', 'input_config' => $inputSingleId, 'info_form' => 'Masukkan Player ID Free Fire Philippines.', 'service_badges' => [], 'sort_order' => 3],
-            ['cat' => 'Free Fire', 'name' => 'Free Fire Thailand', 'sub_name' => 'Diamonds', 'slug' => 'free-fire-thailand', 'thumbnail' => $cdnGi . '1796026292964_bf5814d8.webp', 'input_config' => $inputSingleId, 'info_form' => 'Masukkan Player ID Free Fire Thailand.', 'service_badges' => [], 'sort_order' => 4],
-            ['cat' => 'Free Fire', 'name' => 'Free Fire Bangladesh', 'sub_name' => 'Diamonds', 'slug' => 'free-fire-bangladesh', 'thumbnail' => $cdnGi . '1796026292964_bf5814d8.webp', 'input_config' => $inputSingleId, 'info_form' => 'Masukkan Player ID Free Fire Bangladesh.', 'service_badges' => [], 'sort_order' => 5],
-            ['cat' => 'Free Fire', 'name' => 'Free Fire Brazil', 'sub_name' => 'Diamonds', 'slug' => 'free-fire-brazil', 'thumbnail' => $cdnGi . '1796026292964_bf5814d8.webp', 'input_config' => $inputSingleId, 'info_form' => 'Masukkan Player ID Free Fire Brazil.', 'service_badges' => [], 'sort_order' => 6],
-            ['cat' => 'Free Fire', 'name' => 'Free Fire LATAM', 'sub_name' => 'Diamonds', 'slug' => 'free-fire-latam', 'thumbnail' => $cdnGi . '1796026292964_bf5814d8.webp', 'input_config' => $inputSingleId, 'info_form' => 'Masukkan Player ID Free Fire LATAM.', 'service_badges' => [], 'sort_order' => 7],
+            ['cat' => 'Free Fire', 'name' => 'Free Fire Global', 'sub_name' => 'Diamonds', 'slug' => 'free-fire-global', 'thumbnail' => '/images/games/ff-global.jpg', 'input_config' => $inputSingleId, 'info_form' => 'Masukkan Player ID Free Fire Global.', 'service_badges' => [], 'sort_order' => 1],
+            ['cat' => 'Free Fire', 'name' => 'Free Fire MY/SG', 'sub_name' => 'Diamonds', 'slug' => 'free-fire-my-sg', 'thumbnail' => '/images/games/ff-mysg.jpg', 'input_config' => $inputSingleId, 'info_form' => 'Masukkan Player ID Free Fire Malaysia/Singapore.', 'service_badges' => [], 'sort_order' => 2],
+            ['cat' => 'Free Fire', 'name' => 'Free Fire Philippines', 'sub_name' => 'Diamonds', 'slug' => 'free-fire-philippines', 'thumbnail' => '/images/games/ff-ph.jpg', 'input_config' => $inputSingleId, 'info_form' => 'Masukkan Player ID Free Fire Philippines.', 'service_badges' => [], 'sort_order' => 3],
+            ['cat' => 'Free Fire', 'name' => 'Free Fire Thailand', 'sub_name' => 'Diamonds', 'slug' => 'free-fire-thailand', 'thumbnail' => '/images/games/ff-th.jpg', 'input_config' => $inputSingleId, 'info_form' => 'Masukkan Player ID Free Fire Thailand.', 'service_badges' => [], 'sort_order' => 4],
+            ['cat' => 'Free Fire', 'name' => 'Free Fire Bangladesh', 'sub_name' => 'Diamonds', 'slug' => 'free-fire-bangladesh', 'thumbnail' => '/images/games/ff-bd.jpg', 'input_config' => $inputSingleId, 'info_form' => 'Masukkan Player ID Free Fire Bangladesh.', 'service_badges' => [], 'sort_order' => 5],
+            ['cat' => 'Free Fire', 'name' => 'Free Fire Brazil', 'sub_name' => 'Diamonds', 'slug' => 'free-fire-brazil', 'thumbnail' => '/images/games/ff-br.jpg', 'input_config' => $inputSingleId, 'info_form' => 'Masukkan Player ID Free Fire Brazil.', 'service_badges' => [], 'sort_order' => 6],
+            ['cat' => 'Free Fire', 'name' => 'Free Fire LATAM', 'sub_name' => 'Diamonds', 'slug' => 'free-fire-latam', 'thumbnail' => '/images/games/ff-latam.jpg', 'input_config' => $inputSingleId, 'info_form' => 'Masukkan Player ID Free Fire LATAM.', 'service_badges' => [], 'sort_order' => 7],
 
             // === CATEGORY: Voucher (3 services) ===
             [

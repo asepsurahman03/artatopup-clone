@@ -58,6 +58,7 @@
     </main>
 
     @include('partials.footer')
+    @include('partials.cs-widget')
 
     {{-- 1. MODAL PILIH BAHASA (8 Languages 2-Column Grid) --}}
     @php
