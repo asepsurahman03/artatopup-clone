@@ -373,7 +373,7 @@ class DatabaseSeeder extends Seeder
             // === CATEGORY: Roblox (4 services) ===
             [
                 'cat' => 'Roblox', 'name' => 'Roblox - Via Username', 'sub_name' => 'Robux', 'slug' => 'roblox-via-username',
-                'thumbnail' => $cdnGi . '1797442561518_2d91eeb9.webp',
+                'thumbnail' => '/images/games/roblox-username.jpg',
                 'input_config' => $inputRobloxUser,
                 'info_form' => 'Masukkan Username akun Roblox kamu dan pastikan Gamepass sudah dibuat sesuai nominal.',
                 'service_badges' => [['name' => 'Robux Via Username', 'icon' => $robuxIcon]],
@@ -381,7 +381,7 @@ class DatabaseSeeder extends Seeder
             ],
             [
                 'cat' => 'Roblox', 'name' => 'Roblox - Via Login', 'sub_name' => 'Robux', 'slug' => 'roblox-via-login',
-                'thumbnail' => $cdnGi . '1797442567297_cca7df08.webp',
+                'thumbnail' => '/images/games/roblox-login.jpg',
                 'input_config' => $inputRobloxLogin,
                 'info_form' => 'Masukkan Username/Email beserta Password & Backup Code 2FA Roblox kamu.',
                 'service_badges' => [['name' => 'Robux Via Login', 'icon' => $robuxIcon]],
@@ -389,7 +389,7 @@ class DatabaseSeeder extends Seeder
             ],
             [
                 'cat' => 'Roblox', 'name' => 'Roblox - Gift in Game', 'sub_name' => 'Gamepass, Item', 'slug' => 'roblox-gift-in-game',
-                'thumbnail' => $cdnGi . '1797442602738_35989b0c.webp',
+                'thumbnail' => '/images/games/roblox-gift.jpg',
                 'input_config' => $inputRobloxUser,
                 'info_form' => 'Masukkan Username Roblox untuk pengiriman Gift Gamepass / Item in-game (Blox Fruits, Fisch, dll).',
                 'service_badges' => [],
@@ -397,7 +397,7 @@ class DatabaseSeeder extends Seeder
             ],
             [
                 'cat' => 'Roblox', 'name' => 'Roblox - Voucher', 'sub_name' => 'Gift Card', 'slug' => 'roblox-voucher',
-                'thumbnail' => $cdnGi . '1797442609276_8d5bad05.webp',
+                'thumbnail' => '/images/games/roblox-voucher.jpg',
                 'input_config' => $inputPhone,
                 'info_form' => 'Kode Voucher Roblox Gift Card akan dikirim otomatis pada halaman invoice & WhatsApp.',
                 'service_badges' => [],
